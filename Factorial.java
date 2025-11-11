@@ -1,0 +1,14 @@
+// Factorial.java
+import java.util.*;
+public class Factorial {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Running Factorial program...");
+        // Add logic here
+        sc.close();
+    }
+    // Example helper method
+    public static void exampleMethod() {
+        System.out.println("This is a helper method for Factorial.");
+    }
+}
